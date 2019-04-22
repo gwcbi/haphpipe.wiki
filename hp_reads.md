@@ -1,5 +1,5 @@
 # hp_reads
-## Stages to manipulate reads. 
+Stages to manipulate reads. 
 
 ### hp_sample_reads
 Subsample reads using seqtk ([seqtk documentation](https://github.com/lh3/seqtk))
