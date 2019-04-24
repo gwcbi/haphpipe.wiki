@@ -2,7 +2,7 @@
 Stages to manipulate reads. Use -h after any command for a list of options. 
 
 ### hp_sample_reads
-Subsample reads using seqtk ([seqtk documentation](https://github.com/lh3/seqtk))
+Subsample reads using seqtk ([seqtk documentation](https://github.com/lh3/seqtk)).
 
 *Input/Output Arguments:* 
 
