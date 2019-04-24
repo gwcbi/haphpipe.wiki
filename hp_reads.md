@@ -1,13 +1,34 @@
 # hp_reads
-Stages to manipulate reads. 
+Stages to manipulate reads. Use -h after any command for a list of options. 
 
 ### hp_sample_reads
-Subsample reads using seqtk ([seqtk documentation](https://github.com/lh3/seqtk))\
+Subsample reads using seqtk ([seqtk documentation](https://github.com/lh3/seqtk))
 
-Input/Output: \
-- --fq1 FQ1
-Sample options:
-Settings:
+*Input/Output Arguments:* 
+
+Option        | Description
+------------- |-------------
+--fq1         |Fastq file with read 1
+--fq2         |Fastq file with read 2
+--fqU         |Fastq file with unpaired reads
+--outdir      |Output directory, default is current directory
+
+*Sample Options:*
+
+Option                   | Description
+-------------------------|-------------
+--nreads                 |Number of reads to sample. If greater than the number of reads in file, all reads will be sampled.
+--frac                   |Fraction of reads to sample, between 0 and 1. Each read has [frac] probability of being sampled, so the number of sampled reads is not precisely [frac * number of reads].
+--seed                   |Seed for random number generator.
+
+*Settings:*
+
+Option        | Description
+------------- |-------------
+--quiet       |Do not write output to console (silence stdout and stderr), default is False.
+--logfile     |Append console output to this file.
+--debug       |Print commands but do not run, default is False.
+
 ### hp_trim_reads
 ### hp_join_reads
 ### hp_ec_reads
