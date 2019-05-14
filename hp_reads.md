@@ -30,5 +30,33 @@ Option        | Description
 --debug       |Print commands but do not run, default is False.
 
 ### hp_trim_reads
+Trim reads using Trimmomatic ([Trimmomatic documentation](https://github.com/timflutre/trimmomatic)).
+
+*Input/Output Arguments:* 
+
+Option        | Description
+------------- |-------------
+--fq1         |Fastq file with read 1
+--fq2         |Fastq file with read 2
+--fqU         |Fastq file with unpaired reads
+--outdir      |Output directory, default is current directory
+
+*Sample Options:*
+
+Option                   | Description
+-------------------------|-------------
+--adapter_file           |Adapter file.
+--trimmers               |Trim commands for trimmomatic (default: ['LEADING:3', 'TRAILING:3', 'SLIDINGWINDOW:4:15', 'MINLEN:36'])
+--encoding               |Quality score encoding.
+
+*Settings:*
+
+Option        | Description
+------------- |-------------
+--ncpu        |Number of CPU to use (default: 1).
+--quiet       |Do not write output to console (silence stdout and stderr) (default: False).
+--logfile     |Append console output to this file.
+--debug       |Print commands but do not run, default is False.
+
 ### hp_join_reads
 ### hp_ec_reads
