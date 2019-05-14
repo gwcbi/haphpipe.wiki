@@ -59,4 +59,53 @@ Option        | Description
 --debug       |Print commands but do not run, default is False.
 
 ### hp_join_reads
+Join reads using FLASH ([FLASH documentation](https://github.com/dstreett/FLASH2)).
+
+*Input/Output Arguments:* 
+
+Option        | Description
+------------- |-------------
+--fq1         |Fastq file with read 1
+--fq2         |Fastq file with read 2
+--outdir      |Output directory, default is current directory
+
+*Sample Options:*
+
+Option                   | Description
+-------------------------|-------------
+--min_overlap            |The minimum required overlap length between two reads to provide a confident overlap (default: 10).
+--max_overlap            |Maximum overlap length expected in approximately 90% of read pairs, longer overlaps are penalized.
+--allow_outies           |Also try combining read pairs in the "outie" orientation (default: False).
+--encoding               |Quality score encoding.
+
+*Settings:*
+
+Option        | Description
+------------- |-------------
+--ncpu        |Number of CPU to use (default: 1).
+--keep_tmp    |Keep temporary directory (default: False).
+--quiet       |Do not write output to console (silence stdout and stderr) (default: False).
+--logfile     |Append console output to this file.
+--debug       |Print commands but do not run, default is False.
+
 ### hp_ec_reads
+Error correct reads using spades ([Spades documentation](https://github.com/ablab/spades)).
+
+*Input/Output Arguments:* 
+
+Option        | Description
+------------- |-------------
+--fq1         |Fastq file with read 1
+--fq2         |Fastq file with read 2
+--fqU         |Fastq file with unpaired reads
+--outdir      |Output directory, default is current directory
+
+*Settings:*
+
+Option        | Description
+------------- |-------------
+--ncpu        |Number of CPU to use (default: 1).
+--keep_tmp    |Keep temporary directory (default: False).
+--quiet       |Do not write output to console (silence stdout and stderr) (default: False).
+--logfile     |Append console output to this file.
+--debug       |Print commands but do not run, default is False.
