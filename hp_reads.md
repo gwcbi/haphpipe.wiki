@@ -45,7 +45,7 @@ Option        | Description
 --fqU         |Fastq file with unpaired reads
 --outdir      |Output directory, default is current directory
 
-*Sample Options:*
+*Trimmomatic Options:*
 
 Option                   | Description
 -------------------------|-------------
@@ -75,7 +75,7 @@ Option        | Description
 --fq2         |Fastq file with read 2
 --outdir      |Output directory, default is current directory
 
-*Sample Options:*
+*FLASH Settings:*
 
 Option                   | Description
 -------------------------|-------------
