@@ -1,8 +1,8 @@
 # Welcome to the haphpipe wiki!
 
-### Input/output file formats for all modules [here](https://github.com/gwcbi/haphpipe/wiki/File-Formats)
+### Input/output file formats for all modules [here](https://github.com/gwcbi/haphpipe/wiki/File-Formats).
 
-### View options for all modules below:
+### View detailed options for all modules below:
 ### [hp_reads](https://github.com/gwcbi/haphpipe/wiki/hp_reads)
 ### [hp_assemble](https://github.com/gwcbi/haphpipe/wiki/hp_assemble)
 ### hp_annotate
