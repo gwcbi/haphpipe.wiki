@@ -1,6 +1,6 @@
 # Welcome to the haphpipe wiki!
 
-### Input/output file formats for all modules [here](https://github.com/gwcbi/haphpipe/wiki/File-Input-Output).
+### Summary of input/output file formats for all modules [here](https://github.com/gwcbi/haphpipe/wiki/File-Input-Output).
 
 ### View detailed options for all modules below:
 ### [hp_reads](https://github.com/gwcbi/haphpipe/wiki/hp_reads)
