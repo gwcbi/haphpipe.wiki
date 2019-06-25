@@ -64,3 +64,8 @@ Option        | Description
 --quiet       |Do not write output to console (silence stdout and stderr) (default: False).
 --logfile     |Append console output to this file.
 --debug       |Print commands but do not run, default is False.
+
+### hp_align_reads
+### hp_call_variants
+### hp_vcf_to_consensus
+### hp_refine_assembly
