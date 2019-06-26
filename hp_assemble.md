@@ -36,6 +36,35 @@ Option        | Description
 
 ### hp_assemble_amplicons
 
+Assemble contigs using reference and amplicon regions.
+
+*Output files:* <br> 
+
+*Input/Output Arguments:* 
+
+Option        | Description
+------------- |-------------
+--contigs_fa         |Fasta file with assembled contigs
+--ref_fa         |Fasta file with reference genome to scaffold against
+--ref_gtf         |GTF format file containing amplicon regions
+--outdir      |Output directory, default is current directory
+
+*Scaffold Options:*
+
+Option                   | Description
+-------------------------|-------------
+--sample_id| Sample ID (default: sampleXX)
+--padding |Bases to include outside reference annotation (default: 50)
+
+*Settings:*
+
+Option        | Description
+------------- |-------------
+--keep_tmp | Keep temporary directory (default: False)
+--quiet       |Do not write output to console (silence stdout and stderr) (default: False)
+--logfile     |Append console output to this file.
+--debug       |Print commands but do not run (default: False)
+
 ### hp_assemble_scaffold
 
 Scaffold contigs using reference sequence.
@@ -66,6 +95,137 @@ Option        | Description
 --debug       |Print commands but do not run, default is False.
 
 ### hp_align_reads
+
+Align reads to reference.
+
+*Output files:* <br>
+
+*Input/Output Arguments:* 
+
+Option        | Description
+------------- |-------------
+--fq1         |Fastq file with read 1
+--fq2         |Fastq file with read 2
+--fqU         |Fastq file with unpaired reads
+--ref_fa.     |Reference fasta file
+--outdir      |Output directory, default is current directory
+
+*Alignment Options:*
+
+Option                   | Description
+-------------------------|-------------
+--bt2_preset           |{very-fast, fast, sensitive,very-sensitive,very-fast-local,fast-local,sensitive-local,very-sensitive-local}
+--sample_id |Sample ID. Used as read group ID in BAM (default: sampleXX)
+--no_realign |Do not realign indels (default: False)
+--remove_duplicates |Remove duplicates from final alignment. Otherwise duplicates are marked but not removed. (default: False)
+--encoding |{Phred+33,Phred+64} Quality score encoding.
+
+*Settings:*
+
+Option        | Description
+------------- |-------------
+--ncpu    |Number of CPUs to use (default: 1)
+--xmx | Maximum heap size for Java VM, in GB (default: 32)
+--keep_tmp        |Additional options (default: False).
+--quiet       |Do not write output to console (silence stdout and stderr) (default: False).
+--logfile     |Append console output to this file.
+--debug       |Print commands but do not run, default is False.
+
 ### hp_call_variants
+
+Call variants.
+
+*Output files:* <br> 
+
+*Input/Output Arguments:* 
+
+Option        | Description
+------------- |-------------
+--aln_bam         |Alignment file
+--ref_fa       |Reference fasta file
+--outdir      |Output directory, default is current directory
+
+*Variant Calling Options:*
+
+Option                   | Description
+-------------------------|-------------
+--emit_all           |Output calls for all site (default: False)
+--min_base_qual | Minimum base quality required to consider a base for calling. (default: 15)
+
+*Settings:*
+
+Option        | Description
+------------- |-------------
+--ncpu    |Number of CPUs to use (default: 1)
+--xmx | Maximum heap size for Java VM, in GB (default: 32)
+--keep_tmp        |Additional options (default: False).
+--quiet       |Do not write output to console (silence stdout and stderr) (default: False).
+--logfile     |Append console output to this file.
+--debug       |Print commands but do not run, default is False.
+
 ### hp_vcf_to_consensus
+
+Create consensus sequence from VCF.
+
+*Output files:* <br> 
+
+*Input/Output Arguments:* 
+
+Option        | Description
+------------- |-------------
+--vcf         |VCF file (created with all sites)
+--outdir      |Output directory, default is current directory
+--sampidx | Index for sample if multi-sample VCF (default: 0)
+
+*Variant Options:*
+
+Option                   | Description
+-------------------------|-------------
+--min_DP           | Minimum depth to call site (default: 1)
+--major |Allele fraction to make unambiguous call (default: 0.5)
+--minor | Allele fraction to make ambiguous call (default: 0.2)
+
+*Settings:*
+
+Option        | Description
+------------- |-------------
+--keep_tmp        |Additional options (default: False).
+--quiet       |Do not write output to console (silence stdout and stderr) (default: False).
+--logfile     |Append console output to this file.
+
 ### hp_refine_assembly
+
+Three step assembly refinement: align reads, call variants, and update reference.
+
+*Output files:* <br>
+
+*Input/Output Arguments:* 
+
+Option        | Description
+------------- |-------------
+--fq1         |Fastq file with read 1
+--fq2         |Fastq file with read 2
+--fqU         |Fastq file with unpaired reads
+--ref_fa.     |Reference fasta file
+--outdir      |Output directory, default is current directory
+
+*Refinement Options:*
+
+Option                   | Description
+-------------------------|-------------
+--max_step           |Maximum number of refinement steps (default: 1)
+--subsample |Use a subsample of reads for refinement
+--seed |Seed for random number generator (ignored if not subsampling)
+--sample_id |Sample ID. Used as read group ID in BAM (default: sampleXX)
+
+
+*Settings:*
+
+Option        | Description
+------------- |-------------
+--ncpu    |Number of CPUs to use (default: 1)
+--xmx | Maximum heap size for Java VM, in GB (default: 32)
+--keep_tmp        |Additional options (default: False).
+--quiet       |Do not write output to console (silence stdout and stderr) (default: False).
+--logfile     |Append console output to this file.
+--debug       |Print commands but do not run, default is False.
