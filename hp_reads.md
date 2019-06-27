@@ -10,10 +10,10 @@ Subsample reads using seqtk ([seqtk documentation](https://github.com/lh3/seqtk)
 
 Option        | Description
 ------------- |-------------
---fq1         |Fastq file with read 1
---fq2         |Fastq file with read 2
---fqU         |Fastq file with unpaired reads
---outdir      |Output directory, default is current directory
+--fq1         |Fastq file with read 1.
+--fq2         |Fastq file with read 2.
+--fqU         |Fastq file with unpaired reads.
+--outdir      |Output directory (default: current directory).
 
 *Sample Options:*
 
@@ -40,17 +40,17 @@ Trim reads using Trimmomatic ([Trimmomatic documentation](https://github.com/tim
 
 Option        | Description
 ------------- |-------------
---fq1         |Fastq file with read 1
---fq2         |Fastq file with read 2
---fqU         |Fastq file with unpaired reads
---outdir      |Output directory, default is current directory
+--fq1         |Fastq file with read 1.
+--fq2         |Fastq file with read 2.
+--fqU         |Fastq file with unpaired reads.
+--outdir      |Output directory (default: current directory).
 
 *Trimmomatic Options:*
 
 Option                   | Description
 -------------------------|-------------
 --adapter_file           |Adapter file.
---trimmers               |Trim commands for trimmomatic (default: ['LEADING:3', 'TRAILING:3', 'SLIDINGWINDOW:4:15', 'MINLEN:36'])
+--trimmers               |Trim commands for trimmomatic (default: ['LEADING:3', 'TRAILING:3', 'SLIDINGWINDOW:4:15', 'MINLEN:36']).
 --encoding               |Quality score encoding.
 
 *Settings:*
@@ -60,7 +60,7 @@ Option        | Description
 --ncpu        |Number of CPU to use (default: 1).
 --quiet       |Do not write output to console (silence stdout and stderr) (default: False).
 --logfile     |Append console output to this file.
---debug       |Print commands but do not run, default is False.
+--debug       |Print commands but do not run (default: False).
 
 ### hp_join_reads
 Join reads using FLASH ([FLASH documentation](https://github.com/dstreett/FLASH2)).
@@ -71,9 +71,9 @@ Join reads using FLASH ([FLASH documentation](https://github.com/dstreett/FLASH2
 
 Option        | Description
 ------------- |-------------
---fq1         |Fastq file with read 1
---fq2         |Fastq file with read 2
---outdir      |Output directory, default is current directory
+--fq1         |Fastq file with read 1.
+--fq2         |Fastq file with read 2.
+--outdir      |Output directory (default: current directory).
 
 *FLASH Settings:*
 
@@ -92,7 +92,7 @@ Option        | Description
 --keep_tmp    |Keep temporary directory (default: False).
 --quiet       |Do not write output to console (silence stdout and stderr) (default: False).
 --logfile     |Append console output to this file.
---debug       |Print commands but do not run, default is False.
+--debug       |Print commands but do not run (default: False).
 
 ### hp_ec_reads
 Error correct reads using spades ([Spades documentation](https://github.com/ablab/spades)).
@@ -103,10 +103,10 @@ Error correct reads using spades ([Spades documentation](https://github.com/abla
 
 Option        | Description
 ------------- |-------------
---fq1         |Fastq file with read 1
---fq2         |Fastq file with read 2
---fqU         |Fastq file with unpaired reads
---outdir      |Output directory, default is current directory
+--fq1         |Fastq file with read 1.
+--fq2         |Fastq file with read 2.
+--fqU         |Fastq file with unpaired reads.
+--outdir      |Output directory (default: current directory).
 
 *Settings:*
 
