@@ -229,3 +229,35 @@ Option        | Description
 --quiet       |Do not write output to console (silence stdout and stderr) (default: False).
 --logfile     |Append console output to this file.
 --debug       |Print commands but do not run (default: False).
+
+### hp_finalize_assembly
+Finalize consensus sequence, align all reads to consensus, and call variants in dataset.
+
+*Output files:* <br> denovo_contigs.fna <br> denovo_summary.txt
+
+*Input/Output Arguments:* 
+
+Option        | Description
+------------- |-------------
+--fq1         |Fastq file with read 1.
+--fq2         |Fastq file with read 2.
+--fqU         |Fastq file with unpaired reads.
+--ref_fa |Consensus fasta file.
+--outdir      |Output directory (default: current directory).
+
+*Consensus Options:*
+
+Option                   | Description
+-------------------------|-------------
+--bt2_preset|{very-fast,fast,sensitive,very-sensitive,very-fast-local,fast-local,sensitive-local,very-sensitive-local} Bowtie2 preset to use (default: very-sensitive).
+--sample_id |Sample ID (default: sampleXX).
+
+*Settings:*
+
+Option        | Description
+------------- |-------------
+--ncpu | Number of CPU to use (default: 1).
+--keep_tmp | Keep temporary directory (default: False).
+--quiet       |Do not write output to console (silence stdout and stderr) (default: False).
+--logfile     |Append console output to this file.
+--debug       |Print commands but do not run (default: False).
