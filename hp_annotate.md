@@ -11,19 +11,19 @@ Align amplicons to reference.
 
 Option        | Description
 ------------- |-------------
---amplicons_fa         |Fasta file with assembled amplicons
---ref_fa         |Reference fasta file
+--amplicons_fa         |Fasta file with assembled amplicons.
+--ref_fa         |Reference fasta file.
 --ref_gtf         |GTF format file containing amplicon regions. Primary and alternate coding regions should be provided in the attribute field (for amino acid alignment).
---outdir      |Output directory, default is current directory
+--outdir      |Output directory (default: False).
 
 *Settings:*
 
 Option        | Description
 ------------- |-------------
---keep_tmp | Keep temporary directory (default: False)
---quiet       |Do not write output to console (silence stdout and stderr) (default: False)
+--keep_tmp | Keep temporary directory (default: False).
+--quiet       |Do not write output to console (silence stdout and stderr) (default: False).
 --logfile     |Append console output to this file.
---debug       |Print commands but do not run (default: False)
+--debug       |Print commands but do not run (default: False).
 
 ### hp_post_assembly
 
