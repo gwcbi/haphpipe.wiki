@@ -11,10 +11,10 @@ Assemble reads using denovo assembly.
 
 Option        | Description
 ------------- |-------------
---fq1         |Fastq file with read 1
---fq2         |Fastq file with read 2
---fqU         |Fastq file with unpaired reads
---outdir      |Output directory, default is current directory
+--fq1         |Fastq file with read 1.
+--fq2         |Fastq file with read 2.
+--fqU         |Fastq file with unpaired reads.
+--outdir      |Output directory (default: current directory).
 
 *Assembly Options:*
 
@@ -28,11 +28,11 @@ Option                   | Description
 
 Option        | Description
 ------------- |-------------
---ncpu | Number of CPU to use (default: 1)
---keep_tmp | Keep temporary directory (default: False)
---quiet       |Do not write output to console (silence stdout and stderr) (default: False)
+--ncpu | Number of CPU to use (default: 1).
+--keep_tmp | Keep temporary directory (default: False).
+--quiet       |Do not write output to console (silence stdout and stderr) (default: False).
 --logfile     |Append console output to this file.
---debug       |Print commands but do not run (default: False)
+--debug       |Print commands but do not run (default: False).
 
 ### hp_assemble_amplicons
 
@@ -44,26 +44,26 @@ Assemble contigs using reference and amplicon regions.
 
 Option        | Description
 ------------- |-------------
---contigs_fa         |Fasta file with assembled contigs
---ref_fa         |Fasta file with reference genome to scaffold against
---ref_gtf         |GTF format file containing amplicon regions
---outdir      |Output directory, default is current directory
+--contigs_fa         |Fasta file with assembled contigs.
+--ref_fa         |Fasta file with reference genome to scaffold against.
+--ref_gtf         |GTF format file containing amplicon regions.
+--outdir      |Output directory (default: current directory).
 
 *Scaffold Options:*
 
 Option                   | Description
 -------------------------|-------------
---sample_id| Sample ID (default: sampleXX)
---padding |Bases to include outside reference annotation (default: 50)
+--sample_id| Sample ID (default: sampleXX).
+--padding |Bases to include outside reference annotation (default: 50).
 
 *Settings:*
 
 Option        | Description
 ------------- |-------------
---keep_tmp | Keep temporary directory (default: False)
---quiet       |Do not write output to console (silence stdout and stderr) (default: False)
+--keep_tmp | Keep temporary directory (default: False).
+--quiet       |Do not write output to console (silence stdout and stderr) (default: False).
 --logfile     |Append console output to this file.
---debug       |Print commands but do not run (default: False)
+--debug       |Print commands but do not run (default: False).
 
 ### hp_assemble_scaffold
 
@@ -75,15 +75,15 @@ Scaffold contigs using reference sequence.
 
 Option        | Description
 ------------- |-------------
---contigs_fa         |Fasta file with assembled contigs
---ref_fa       |Fasta file with reference genome to scaffold against
---outdir      |Output directory, default is current directory
+--contigs_fa         |Fasta file with assembled contigs.
+--ref_fa       |Fasta file with reference genome to scaffold against.
+--outdir      |Output directory (default: current directory).
 
 *Scaffold Options:*
 
 Option                   | Description
 -------------------------|-------------
---seqname           |Name to append to scaffold sequence (default: sample01)
+--seqname           |Name to append to scaffold sequence (default: sample01).
 
 *Settings:*
 
@@ -92,7 +92,7 @@ Option        | Description
 --keep_tmp        |Additional options (default: False).
 --quiet       |Do not write output to console (silence stdout and stderr) (default: False).
 --logfile     |Append console output to this file.
---debug       |Print commands but do not run, default is False.
+--debug       |Print commands but do not run (default: False).
 
 ### hp_align_reads
 
@@ -104,32 +104,32 @@ Align reads to reference.
 
 Option        | Description
 ------------- |-------------
---fq1         |Fastq file with read 1
---fq2         |Fastq file with read 2
---fqU         |Fastq file with unpaired reads
---ref_fa.     |Reference fasta file
---outdir      |Output directory, default is current directory
+--fq1         |Fastq file with read 1.
+--fq2         |Fastq file with read 2.
+--fqU         |Fastq file with unpaired reads.
+--ref_fa.     |Reference fasta file.
+--outdir      |Output directory (default: current directory).
 
 *Alignment Options:*
 
 Option                   | Description
 -------------------------|-------------
 --bt2_preset           |{very-fast, fast, sensitive,very-sensitive,very-fast-local,fast-local,sensitive-local,very-sensitive-local}
---sample_id |Sample ID. Used as read group ID in BAM (default: sampleXX)
---no_realign |Do not realign indels (default: False)
---remove_duplicates |Remove duplicates from final alignment. Otherwise duplicates are marked but not removed. (default: False)
+--sample_id |Sample ID. Used as read group ID in BAM (default: sampleXX).
+--no_realign |Do not realign indels (default: False).
+--remove_duplicates |Remove duplicates from final alignment. Otherwise duplicates are marked but not removed (default: False).
 --encoding |{Phred+33,Phred+64} Quality score encoding.
 
 *Settings:*
 
 Option        | Description
 ------------- |-------------
---ncpu    |Number of CPUs to use (default: 1)
---xmx | Maximum heap size for Java VM, in GB (default: 32)
+--ncpu    |Number of CPUs to use (default: 1).
+--xmx | Maximum heap size for Java VM, in GB (default: 32).
 --keep_tmp        |Additional options (default: False).
 --quiet       |Do not write output to console (silence stdout and stderr) (default: False).
 --logfile     |Append console output to this file.
---debug       |Print commands but do not run, default is False.
+--debug       |Print commands but do not run (default: False).
 
 ### hp_call_variants
 
@@ -141,27 +141,27 @@ Call variants.
 
 Option        | Description
 ------------- |-------------
---aln_bam         |Alignment file
---ref_fa       |Reference fasta file
---outdir      |Output directory, default is current directory
+--aln_bam         |Alignment file.
+--ref_fa       |Reference fasta file.
+--outdir      |Output directory (default: False).
 
 *Variant Calling Options:*
 
 Option                   | Description
 -------------------------|-------------
---emit_all           |Output calls for all site (default: False)
---min_base_qual | Minimum base quality required to consider a base for calling. (default: 15)
+--emit_all           |Output calls for all site (default: False).
+--min_base_qual | Minimum base quality required to consider a base for calling (default: 15).
 
 *Settings:*
 
 Option        | Description
 ------------- |-------------
---ncpu    |Number of CPUs to use (default: 1)
---xmx | Maximum heap size for Java VM, in GB (default: 32)
+--ncpu    |Number of CPUs to use (default: 1).
+--xmx | Maximum heap size for Java VM, in GB (default: 32).
 --keep_tmp        |Additional options (default: False).
 --quiet       |Do not write output to console (silence stdout and stderr) (default: False).
 --logfile     |Append console output to this file.
---debug       |Print commands but do not run, default is False.
+--debug       |Print commands but do not run (default: False).
 
 ### hp_vcf_to_consensus
 
@@ -173,17 +173,17 @@ Create consensus sequence from VCF.
 
 Option        | Description
 ------------- |-------------
---vcf         |VCF file (created with all sites)
---outdir      |Output directory, default is current directory
---sampidx | Index for sample if multi-sample VCF (default: 0)
+--vcf         |VCF file (created with all sites).
+--outdir      |Output directory (default: False).
+--sampidx | Index for sample if multi-sample VCF (default: 0).
 
 *Variant Options:*
 
 Option                   | Description
 -------------------------|-------------
---min_DP           | Minimum depth to call site (default: 1)
---major |Allele fraction to make unambiguous call (default: 0.5)
---minor | Allele fraction to make ambiguous call (default: 0.2)
+--min_DP           | Minimum depth to call site (default: 1).
+--major |Allele fraction to make unambiguous call (default: 0.5).
+--minor | Allele fraction to make ambiguous call (default: 0.2).
 
 *Settings:*
 
@@ -203,29 +203,29 @@ Three step assembly refinement: align reads, call variants, and update reference
 
 Option        | Description
 ------------- |-------------
---fq1         |Fastq file with read 1
---fq2         |Fastq file with read 2
---fqU         |Fastq file with unpaired reads
---ref_fa.     |Reference fasta file
---outdir      |Output directory, default is current directory
+--fq1         |Fastq file with read 1.
+--fq2         |Fastq file with read 2.
+--fqU         |Fastq file with unpaired reads.
+--ref_fa.     |Reference fasta file.
+--outdir      |Output directory (default: False).
 
 *Refinement Options:*
 
 Option                   | Description
 -------------------------|-------------
---max_step           |Maximum number of refinement steps (default: 1)
---subsample |Use a subsample of reads for refinement
---seed |Seed for random number generator (ignored if not subsampling)
---sample_id |Sample ID. Used as read group ID in BAM (default: sampleXX)
+--max_step           |Maximum number of refinement steps (default: 1).
+--subsample |Use a subsample of reads for refinement.
+--seed |Seed for random number generator (ignored if not subsampling).
+--sample_id |Sample ID. Used as read group ID in BAM (default: sampleXX).
 
 
 *Settings:*
 
 Option        | Description
 ------------- |-------------
---ncpu    |Number of CPUs to use (default: 1)
---xmx | Maximum heap size for Java VM, in GB (default: 32)
+--ncpu    |Number of CPUs to use (default: 1).
+--xmx | Maximum heap size for Java VM, in GB (default: 32).
 --keep_tmp        |Additional options (default: False).
 --quiet       |Do not write output to console (silence stdout and stderr) (default: False).
 --logfile     |Append console output to this file.
---debug       |Print commands but do not run, default is False.
+--debug       |Print commands but do not run (default: False).
