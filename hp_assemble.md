@@ -38,7 +38,7 @@ Option        | Description
 
 Assemble contigs using reference and amplicon regions.
 
-*Output files:* <br> 
+*Output files:* <br> amplicon_assembly.fna
 
 *Input/Output Arguments:* 
 
@@ -98,7 +98,7 @@ Option        | Description
 
 Align reads to reference.
 
-*Output files:* <br>
+*Output files:* <br> aligned.bam <br> aligned.bt2.out
 
 *Input/Output Arguments:* 
 
@@ -135,7 +135,7 @@ Option        | Description
 
 Call variants.
 
-*Output files:* <br> 
+*Output files:* <br> variants.vcf.gz
 
 *Input/Output Arguments:* 
 
@@ -167,7 +167,7 @@ Option        | Description
 
 Create consensus sequence from VCF.
 
-*Output files:* <br> 
+*Output files:* <br> consensus.fna
 
 *Input/Output Arguments:* 
 
@@ -197,7 +197,7 @@ Option        | Description
 
 Three step assembly refinement: align reads, call variants, and update reference.
 
-*Output files:* <br>
+*Output files:* <br> refined.fna
 
 *Input/Output Arguments:* 
 
@@ -233,7 +233,7 @@ Option        | Description
 ### hp_finalize_assembly
 Finalize consensus sequence, align all reads to consensus, and call variants in dataset.
 
-*Output files:* <br> denovo_contigs.fna <br> denovo_summary.txt
+*Output files:* <br> final.fna <br> final.ban <br> final.vcf.gz
 
 *Input/Output Arguments:* 
 
