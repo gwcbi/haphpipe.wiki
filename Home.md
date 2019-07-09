@@ -3,7 +3,7 @@
 We have included additional information in this wiki. The README is available [here](https://github.com/gwcbi/haphpipe/blob/master/README.md).
 
 When using HAPHPIPE, please cite our article:
-[insert here]().
+insert later
 
 <br/>
 
