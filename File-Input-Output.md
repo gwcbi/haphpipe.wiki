@@ -12,7 +12,7 @@
 | **hp_vcf_to_consensus** |_.vcf_ | _consensus.fna_ |
 | **hp_refine_assembly** |._fastq_._gz_ or <br> _.fastq_ or <br> _.fq_ and <br> _.fna_ or <br> _.fasta_ or <br> _.fa_ | _refined.fna_ |
 | **finalize_assembly** |._fastq_._gz_ or <br> _.fastq_ or <br> _.fq_ and <br> _.fna_ or <br> _.fasta_ or <br> _.fa_ | _final.fna_ and <br> _final.bam_ and <br> _final.vcf.gz_ |
-| **predict_haplo** |_.bam_ | best.fa |
+| **predict_haplo** |_.bam_ | _best.fa_ |
 | **ph_parser** |_.fa_| _ph_summary.txt_ and <br> _ph_haplotypes.fna_|
 | **pairwise_align**|_.fna_ or <br> _.fasta_ or <br> _.fa_ and <br> _.gtf_|_pairwise_aligned.json_|
 | **extract_pairwise**|_.json_|_stdout.fast_|
