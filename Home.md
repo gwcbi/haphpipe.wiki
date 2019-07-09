@@ -1,9 +1,10 @@
-# Welcome to the haphpipe wiki!
+# Welcome to the HAPHPIPE wiki!
 
 We have included additional information in this wiki. The README is available [here](https://github.com/gwcbi/haphpipe/blob/master/README.md).
 
-### Summary of input/output file formats for all modules [here](https://github.com/gwcbi/haphpipe/wiki/File-Input-Output).
 <br/>
+
+### Summary of input/output file formats for all modules [here](https://github.com/gwcbi/haphpipe/wiki/File-Input-Output).
 
 ### Explanation of example pipelines [here](https://github.com/gwcbi/haphpipe/wiki/Example-Pipelines).
 
