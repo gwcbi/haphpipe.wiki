@@ -4,6 +4,11 @@
 
 ### Explanation of example pipelines [here](https://github.com/gwcbi/haphpipe/wiki/Example-Pipelines).
 
+### Instructions for demos with sample data [here](https://github.com/gwcbi/haphpipe/wiki/Demos).
+
+### To view all available commands, activate your haphpipe envinvironmnt and execute:
+`haphpipe -h`
+
 ### View detailed options for all modules below:
 ### [hp_reads](https://github.com/gwcbi/haphpipe/wiki/hp_reads)
 ### [hp_assemble](https://github.com/gwcbi/haphpipe/wiki/hp_assemble)
