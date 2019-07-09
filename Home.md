@@ -12,7 +12,7 @@ When using HAPHPIPE, please cite our article when it is available. For now, refe
 
 ### Instructions for demos with sample data [here](https://github.com/gwcbi/haphpipe/wiki/Demos).
 
-### To view all available commands, activate your haphpipe envinvironmnt and execute:
+### To view all available commands, activate your HAPHPIPE environment and execute:
 `haphpipe -h`
 
 <br/>
