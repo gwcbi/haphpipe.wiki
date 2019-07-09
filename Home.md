@@ -12,6 +12,8 @@ When using HAPHPIPE, please cite our article when it is available. For now, refe
 
 ### Instructions for demos with sample data [here](https://github.com/gwcbi/haphpipe/wiki/Demos).
 
+### Installation requirement of PredictHaplo [here](https://github.com/gwcbi/haphpipe/wiki/PredictHaplo-installation).
+
 ### To view all available commands, activate your HAPHPIPE environment and execute:
 `haphpipe -h`
 
