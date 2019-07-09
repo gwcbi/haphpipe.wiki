@@ -2,8 +2,7 @@
 
 We have included additional information in this wiki. The README is available [here](https://github.com/gwcbi/haphpipe/blob/master/README.md).
 
-When using HAPHPIPE, please cite our article:
-insert later
+When using HAPHPIPE, please cite our article when it is available. For now, reference the GitHub website: https://github.com/gwcbi/haphpipe
 
 <br/>
 
