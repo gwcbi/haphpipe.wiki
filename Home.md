@@ -1,6 +1,9 @@
 # Welcome to the haphpipe wiki!
 
+We have included additional information in this wiki. The README is available [here](https://github.com/gwcbi/haphpipe/blob/master/README.md).
+
 ### Summary of input/output file formats for all modules [here](https://github.com/gwcbi/haphpipe/wiki/File-Input-Output).
+<br/>
 
 ### Explanation of example pipelines [here](https://github.com/gwcbi/haphpipe/wiki/Example-Pipelines).
 
@@ -9,8 +12,10 @@
 ### To view all available commands, activate your haphpipe envinvironmnt and execute:
 `haphpipe -h`
 
+<br/>
+
 ### View detailed options for all modules below:
-### [hp_reads](https://github.com/gwcbi/haphpipe/wiki/hp_reads)
-### [hp_assemble](https://github.com/gwcbi/haphpipe/wiki/hp_assemble)
-### [hp_haplotype](https://github.com/gwcbi/haphpipe/wiki/hp_haplotype)
-### [hp_annotate](https://github.com/gwcbi/haphpipe/wiki/hp_annotate)
+* ### [hp_reads](https://github.com/gwcbi/haphpipe/wiki/hp_reads)
+* ### [hp_assemble](https://github.com/gwcbi/haphpipe/wiki/hp_assemble)
+* ### [hp_haplotype](https://github.com/gwcbi/haphpipe/wiki/hp_haplotype)
+* ### [hp_annotate](https://github.com/gwcbi/haphpipe/wiki/hp_annotate)
