@@ -2,7 +2,7 @@
 
 Stages to assemble consensus sequence(s). Use -h after any command for a list of options.
 
-### hp_assemble_denovo
+### assemble_denovo
 Assemble reads using denovo assembly.
 
 *Output files:* <br> denovo_contigs.fna <br> denovo_summary.txt
@@ -34,7 +34,7 @@ Option        | Description
 --logfile     |Append console output to this file.
 --debug       |Print commands but do not run (default: False).
 
-### hp_assemble_amplicons
+### assemble_amplicons
 
 Assemble contigs using reference and amplicon regions.
 
@@ -65,7 +65,7 @@ Option        | Description
 --logfile     |Append console output to this file.
 --debug       |Print commands but do not run (default: False).
 
-### hp_assemble_scaffold
+### assemble_scaffold
 
 Scaffold contigs using reference sequence.
 
@@ -94,7 +94,7 @@ Option        | Description
 --logfile     |Append console output to this file.
 --debug       |Print commands but do not run (default: False).
 
-### hp_align_reads
+### align_reads
 
 Align reads to reference.
 
@@ -131,7 +131,7 @@ Option        | Description
 --logfile     |Append console output to this file.
 --debug       |Print commands but do not run (default: False).
 
-### hp_call_variants
+### call_variants
 
 Call variants.
 
@@ -163,7 +163,7 @@ Option        | Description
 --logfile     |Append console output to this file.
 --debug       |Print commands but do not run (default: False).
 
-### hp_vcf_to_consensus
+### vcf_to_consensus
 
 Create consensus sequence from VCF.
 
@@ -193,7 +193,7 @@ Option        | Description
 --quiet       |Do not write output to console (silence stdout and stderr) (default: False).
 --logfile     |Append console output to this file.
 
-### hp_refine_assembly
+### refine_assembly
 
 Three step assembly refinement: align reads, call variants, and update reference.
 
@@ -230,7 +230,7 @@ Option        | Description
 --logfile     |Append console output to this file.
 --debug       |Print commands but do not run (default: False).
 
-### hp_finalize_assembly
+### finalize_assembly
 Finalize consensus sequence, align all reads to consensus, and call variants in dataset.
 
 *Output files:* <br> final.fna <br> final.ban <br> final.vcf.gz
