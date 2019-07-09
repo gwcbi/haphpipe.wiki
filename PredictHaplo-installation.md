@@ -1,6 +1,6 @@
 Users are required to download PredictHaplo on their own computing system prior to running any of the haplotype stages (_hp_predict_haplo_ and _hp_ph_parser_).
 
-Here is how the GW CBI team installed PredictHaplo onto our HPC, which has a slurm scheduling system and Lua module files.
+Here is how the GW CBI team installed PredictHaplo onto our HPC, which has a slurm scheduling system and uses Lua module files.
 
 We cannot help with the installation of this software, but have provided the code that we used here to install PredictHaplo onto our system. Please see [their website](https://bmda.dmi.unibas.ch/software.html) for contact information if needed.
 
