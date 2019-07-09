@@ -1,7 +1,7 @@
 # hp_reads
 Stages to manipulate reads. Use -h after any command for a list of options. 
 
-### hp_sample_reads
+### sample_reads
 Subsample reads using seqtk ([seqtk documentation](https://github.com/lh3/seqtk)).
 
 *Output files:* <br> sample_1.fastq <br> sample_2.fastq
@@ -31,7 +31,7 @@ Option        | Description
 --logfile     |Append console output to this file.
 --debug       |Print commands but do not run, default is False.
 
-### hp_trim_reads
+### trim_reads
 Trim reads using Trimmomatic ([Trimmomatic documentation](https://github.com/timflutre/trimmomatic)).
 
 *Output files:* <br> trimmed_1.fastq <br> trimmed_2.fastq <br> trimmed_U.fastq <br> trimmomatic_summary.out
@@ -62,7 +62,7 @@ Option        | Description
 --logfile     |Append console output to this file.
 --debug       |Print commands but do not run (default: False).
 
-### hp_join_reads
+### join_reads
 Join reads using FLASH ([FLASH documentation](https://github.com/dstreett/FLASH2)).
 
 *Output files:* <br> joined.fastq <br> notjoined_1.fastq <br> notjoined_2.fastq
@@ -94,7 +94,7 @@ Option        | Description
 --logfile     |Append console output to this file.
 --debug       |Print commands but do not run (default: False).
 
-### hp_ec_reads
+### ec_reads
 Error correct reads using spades ([Spades documentation](https://github.com/ablab/spades)).
 
 *Output files:* <br> corrected_1.fastq <br> corrected_2.fastq <br> corrected_U.fastq
