@@ -21,19 +21,18 @@ hp_predict_haplo \
 hp_ph_parser \
     --haplotypes_fa sample1/haphpipe_assemble_01/PH01/PH01.best_1_1617.fas \
     --outdir sample1/haphpipe_assemble_01/PH01
-
 ```
 
 The output files obtained should include: 
 ```
 haphpipe_assemble_01
-  final.fna
-  final.vcf.gz
-  final.vcf.gz.tbi
-  final.bam
-  final.bam.bai
-  final_bt2.out
+    final.fna
+    final.vcf.gz
+    final.vcf.gz.tbi
+    final.bam
+    final.bam.bai
+    final_bt2.out
 PH01
-  ph_haplotypes.fna
-  ph_summary.txt
+    ph_haplotypes.fna
+    ph_summary.txt
 ```
