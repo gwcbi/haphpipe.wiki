@@ -4,7 +4,7 @@ Data for both demos is included in the repository. Both samples should run quick
 
 ## Demo01
 
-We provide a subsample of reads for this sample. We obtained this sample using fastq-dump.
+We provide a subsample of reads for this sample. We obtained this sample using [fastq-dump](https://ncbi.github.io/sra-tools/fastq-dump.html).
 ```
 fastq-dump --origfmt --defline-qual "+" --split-files --accession SRR8525886
 
