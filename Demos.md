@@ -4,6 +4,14 @@ Data for both demos is included in the repository. Both samples should run quick
 
 ## Demo01
 
+We provide a subsample of reads for this sample. We obtained this sample using fastq-dump.
+```
+fastq-dump --origfmt --defline-qual "+" --split-files --accession SRR8525886
+
+condo activate haphpipe
+hp_sample_reads --fq1 SRR8525886_1.fastq --fq2 SRR8525886_2.fastq --nreads 10000
+```
+
 Demo01 uses real HIV-1 data (SRA: [SAMN10820316](https://www.ncbi.nlm.nih.gov/biosample/SAMN10820316)). This demo runs both the _haphpipe_assemble_01_ de novo assembly and _haphpipe_assemble_02_ amplicon assembly pipelines (see [here](https://github.com/gwcbi/haphpipe/wiki/Example-Pipelines) for details). Then, the final output of each pipeline (_final.fna_) is run through the haplotype stages (see [here](https://github.com/gwcbi/haphpipe/wiki/hp_haplotype) for details). To run, activate your HAPHPIPE environment and execute the following code:
 ```
 code block here
@@ -36,4 +44,3 @@ final.bam
 ph_summary.txt
 ph_haplotypes.fna
 ```
-
