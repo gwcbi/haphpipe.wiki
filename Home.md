@@ -8,7 +8,7 @@ When using HAPHPIPE, please cite our article when it is available. For now, refe
 
 ### Summary of input/output file formats for all modules [here](https://github.com/gwcbi/haphpipe/wiki/File-Input-Output).
 
-### Explaination of example pipelines [here](https://github.com/gwcbi/haphpipe/wiki/Example-Pipelines).
+### Explanation of example pipelines [here](https://github.com/gwcbi/haphpipe/wiki/Example-Pipelines).
 
 ### Instructions for demos with sample data [here](https://github.com/gwcbi/haphpipe/wiki/Demos).
 
