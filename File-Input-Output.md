@@ -1,19 +1,19 @@
-| Module | Input Format | Output File Names |
-|---|---|---|
-| **sample_reads**  | ._fastq_._gz_ or <br> _.fastq_ or <br> _.fq_  | _sample_1.fastq_ <br> _sample_2.fastq_  |
-| **trim_reads**  | ._fastq_._gz_ or <br> _.fastq_ or <br> _.fq_  | _trimmed_1.fastq_ <br> _trimmed_2.fastq_ <br> _trimmed_U.fastq_ <br> _trimmomatic_summary.out_  |
-| **join_reads**  | ._fastq_._gz_ or <br> _.fastq_ or <br> _.fq_   | _joined.fastq_ <br> _notjoined_1.fastq_ <br> _notjoined_2.fastq_ |
-| **ec_reads**| ._fastq_._gz_ or <br> _.fastq_ or <br> _.fq_ | _corrected_1.fastq_ <br> _corrected_2.fastq_ <br> _corrected_U.fastq_ |
-| **assemble_denovo**|  ._fastq_._gz_ or <br> _.fastq_ or <br> _.fq_ | _denovo_contigs.fna_ <br> _denovo_summary.txt_ |
-| **hp_assemble_amplicons** | _.fna_ or <br> _.fasta_ or <br> _.fa_ and <br> _.gtf_| _amplicon_assembly.fna_ |
-| **hp_assemble_scaffold** | _.fna_ or <br> _.fasta_ or <br> _.fa_ | _scaffold_aligned.fa_ <br> _scaffold_assembly.fa_ <br> _scaffold_imputed.fa_ <br> _scaffold_padded.out_ |
-| **align_reads** | ._fastq_._gz_ or <br> _.fastq_ or <br> _.fq_ and <br> _.fna_ or <br> _.fasta_ or <br> _.fa_ | _aligned.bam_ <br> _aligned.bt2.out_ |
-| **call_variants** | _.bam_ and <br> _.fna_ or <br> _.fasta_ or <br> _.fa_| _variants.vcf.gz_ |
-| **hp_vcf_to_consensus** |_.vcf_ | _consensus.fna_ |
-| **hp_refine_assembly** |._fastq_._gz_ or <br> _.fastq_ or <br> _.fq_ and <br> _.fna_ or <br> _.fasta_ or <br> _.fa_ | _refined.fna_ |
-| **finalize_assembly** |._fastq_._gz_ or <br> _.fastq_ or <br> _.fq_ and <br> _.fna_ or <br> _.fasta_ or <br> _.fa_ | _final.fna_ and <br> _final.bam_ and <br> _final.vcf.gz_ |
-| **predict_haplo** |._fastq_._gz_ or <br> _.fastq_ or <br> _.fq_ and <br> _.fna_ or <br> _.fasta_ or <br> _.fa_ | _best.fa_ |
-| **ph_parser** |_.fas_| _ph_summary.txt_ and <br> _ph_haplotypes.fna_|
-| **pairwise_align**|_.fna_ or <br> _.fasta_ or <br> _.fa_ and <br> _.gtf_|_pairwise_aligned.json_|
-| **extract_pairwise**|_.json_|_stdout.fast_|
-| **annotate_from_ref**|_.json_ and <br> _.gtf_||
+ Module                 | Input                                | Input Format                                          | Output                                                                  | Output File Names                                                                                       |
+|------------------------|--------------------------------------|-------------------------------------------------------|-------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|
+| **sample_reads**       | FASTQ file(s)                        | _.fastq.gz_ or <br> _.fastq_ or <br> _.fq_            | Subampled FASTQ file(s)                                                 | *sample_1.fastq* <br> *sample_2.fastq*                                                                  |
+| **trim_reads**         | FASTQ file(s)                        | _.fastq.gz_ or <br> _.fastq_ or <br> _.fq_            | Trimmed FASTQ file(s) and <br> summary from Trimmomatic text file       | *trimmed_1.fastq* <br> *trimmed_2.fastq* <br> *trimmed_U.fastq* <br> *trimmomatic_summary.out*          |
+| **join_reads**         | FASTQ file(s)                        | _.fastq.gz_ or <br> _.fastq_ or <br> _.fq_            | FASTQ files for joined reads and unjoined reads                         | _joined.fastq_ <br> *notjoined_1.fastq* <br> *notjoined_2.fastq*                                        |
+| **ec_reads**           | FASTQ file(s)                        | _.fastq.gz_ or <br> _.fastq_ or <br> _.fq_            | Error corrected FASTQ file(s)                                           | *corrected_1.fastq* <br> *corrected_2.fastq* <br> *corrected_U.fastq*                                   |
+| **assemble_denovo**    | FASTQ file(s)                        | _.fastq.gz_ or <br> _.fastq_ or <br> _.fq_            | De novo assembled contigs FASTA file and <br> de novo summary text file | *denovo_contigs.fna* <br> *denovo_summary.txt*                                                          |
+| **assemble_amplicons** | FASTA files and <br> GTF file        | _.fna_ or <br> _.fasta_ or <br> _.fa_ and <br> _.gtf_ | FASTA file with assembled amplicons                                     | *amplicon_assembly.fna*                                                                                 |
+| **assemble_scaffold**  | FASTA files                          | _.fna_ or <br> _.fasta_ or <br> _.fa_                 | FASTA files with scaffolded and aligned sequences and <br> FASTA file with assembled amplicons | *scaffold_aligned.fa* <br> *scaffold_assembly.fa* <br> *scaffold_imputed.fa* <br> *scaffold_padded.out* |
+| **align_reads**        | FASTQ files and <br> FASTA file      | _.fastq.gz_ or <br> _.fastq_ or <br> _.fq_ and <br> _.fna_ or <br> _.fasta_ or <br> _.fa_ | Aligned BAM file and <br> Bowtie2 alignment output summary text file | _aligned.bam_ <br> _aligned.bt2.out_                                |
+| **call_variants**      | BAM and <br> FASTA file              | _.bam_ and <br> _.fna_ or <br> _.fasta_ or <br> _.fa_ | VCF file with variants                                                  | _variants.vcf.gz_                                                                                       |
+| **vcf_to_consensus**   | VCF file                             | _.vcf_                                                | FASTA file with consensus sequence                                      | _consensus.fna_                                                                                         |
+| **refine_assembly**    | FASTQ files and <br> FASTA file      | _.fastq.gz_ or <br> _.fastq_ or <br> _.fq_ and <br> _.fna_ or <br> _.fasta_ or <br> _.fa_ | FASTA file with refined consensus sequence | _refined.fna_                                                       |
+| **finalize_assembly**  | FASTQ files and <br> FASTA file      | _.fastq.gz_ or <br> _.fastq_ or <br> _.fq_ and <br> _.fna_ or <br> _.fasta_ or <br> _.fa_ | FASTA file with final refined consensus sequence and <br> final BAM file with reads aligned to final FASTA file and <br> VCF file with variants relative to *final.fna* | _final.fna_ and <br> _final.bam_ and <br> _final.vcf.gz_            |
+| **predict_haplo**      | FASTQ files and <br> FASTA file      | _.fastq.gz_ or <br> _.fastq_ or <br> _.fq_ and <br> _.fna_ or <br> _.fasta_ or <br> _.fa_ | PredictHaplo's fasta-like output file| _best.fa_                                                           |
+| **ph_parser**          | PredictHaplo's FAS output file       | _.fas_                                                | Summary text file with haplotype diversity statistics and <br> FASTA file with haplotype sequences | *ph_summary.txt* and <br> *ph_haplotypes.fna*                                                           |
+| **pairwise_align**     | FASTA files and <br> GTF file        | _.fna_ or <br> _.fasta_ or <br> _.fa_ and <br> _.gtf_ | JSON file                                                               | *pairwise_aligned.json*                                                                                 |
+| **extract_pairwise**   | JSON file from pairwise_align output | *.json*                                               | FASTA output with region extracted to standard out                      | *stdout.fasta*                                                                                          |
+| **annotate_from_ref**  | JSON file from pairwise_align output and GTF file | _.json_ and <br> _.gtf_              | | |
